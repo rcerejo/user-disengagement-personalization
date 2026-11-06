@@ -4,3 +4,7 @@ reports/*.csv
 reports/figures/
 __pycache__/
 .ipynb_checkpoints/
+tmp/
+docs/interview_prep_so_far.md
+docs/resume_and_interview_assets.md
+notebooks/11_portfolio_interview_prep.ipynb
