@@ -2,6 +2,8 @@
 
 Which viewing behaviors predict whether users will return, and which users get better recommendations from personalization? This project uses [KuaiRand-Pure](https://kuairand.com/), a public dataset of anonymized Kuaishou video exposures and engagement signals, to study both questions and design a follow-up experiment.
 
+**Start with the [product report](reports/final_report.md)** for the findings, the proposed intervention, and the launch criteria. The pipeline uses Python and scikit-learn to build behavioral features, score non-return risk, and compare recommendation approaches.
+
 ## Results
 
 | Question | Result |
@@ -24,7 +26,6 @@ Observed non-return is a proxy for disengagement within the dataset window. The 
 
 | Start here | What you'll find |
 | --- | --- |
-| [Product report](reports/final_report.md) | Findings, proposed intervention, and launch criteria |
 | [Analysis notebooks](notebooks/) | Walkthroughs from data auditing through experiment design |
 | [Methodology](docs/methodology.md) and [metrics](docs/metrics.md) | Cohort definitions, evaluation details, and metric definitions |
 | [Modeling decisions](docs/modeling_decisions.md) and [limitations](docs/limitations.md) | Modeling tradeoffs and threats to validity |
